@@ -1,0 +1,18 @@
+node_modules
+.next
+out
+.DS_Store
+
+# env
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# logs/build cache
+**/*.log
+tsconfig.tsbuildinfo
+
+# local AI/editor configs
+.continue
+.agents
